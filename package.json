@@ -1,0 +1,20 @@
+{
+  "name": "cgpa-booster",
+  "version": "1.0.0",
+  "description": "Ultimate Student Workspace for SGPA/CGPA calculations, target forecasting, attendance tracking, and study notes locker.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8000 -o",
+    "dev": "npx http-server . -p 8000 -o"
+  },
+  "keywords": [
+    "cgpa",
+    "sgpa",
+    "gpa-calculator",
+    "attendance-tracker",
+    "student-dashboard",
+    "portfolio-project"
+  ],
+  "author": "Alex Mercer",
+  "license": "MIT"
+}

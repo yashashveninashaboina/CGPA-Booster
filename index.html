@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Tags -->
+  <title>CGPA Booster | Ultimate College Academic Workspace</title>
+  <meta name="description" content="Track SGPAs, calculate cumulative CGPA, predict grades, log attendance, convert percentage, and organize notes. A modern student academic portal.">
+  <meta name="keywords" content="CGPA Calculator, SGPA Calculator, Grade Predictor, Attendance Tracker, Student Dashboard, Resume Project">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Reusable SVG Gradients and Icons -->
+  <svg style="display: none;">
+    <defs>
+      <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#6366F1" />
+        <stop offset="100%" stop-color="#8B5CF6" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Global Header/Navbar -->
+  <nav class="navbar" id="main-nav">
+    <div class="container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="url(#logo-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        CGPA Booster
+      </a>
+      
+      <div class="nav-links">
+        <a href="pages/dashboard.html" class="nav-link">Dashboard</a>
+        <a href="pages/calculators.html" class="nav-link">Calculators</a>
+        <a href="pages/resources.html" class="nav-link">Resources</a>
+        <a href="pages/about.html" class="nav-link">About</a>
+        <a href="pages/contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark/Light Mode" id="btn-theme-toggle">
+          <!-- Moon Icon (Dark Mode Active Icon, toggles to Light) -->
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <!-- Sun Icon (Light Mode Active Icon, toggles to Dark) -->
+          <svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.22" x2="19.78" y2="4.22"/></svg>
+        </button>
+        
+        <a href="pages/dashboard.html" class="nav-profile" id="nav-profile-widget">
+          <img class="nav-avatar" src="" alt="Student Profile">
+          <div class="nav-profile-info">
+            <span class="nav-profile-name">Student</span>
+            <span class="nav-profile-semester">Loading...</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section" id="hero">
+    <div class="hero-glow"></div>
+    <div class="container">
+      <h1 class="hero-title">Elevate Your Academic<br>Performance with <span>CGPA Booster</span></h1>
+      <p class="hero-subtitle">The ultimate responsive dashboard to calculate your GPA, track class attendance, predict target grades, and organize your academic resources.</p>
+      
+      <div class="hero-buttons">
+        <a href="pages/dashboard.html" class="btn btn-primary" id="hero-btn-dashboard">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+          Go to Dashboard
+        </a>
+        <a href="pages/calculators.html" class="btn btn-secondary" id="hero-btn-calculators">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="9" x2="15" y2="9"></line><line x1="9" y1="13" x2="15" y2="13"></line><line x1="9" y1="17" x2="15" y2="17"></line><line x1="12" y1="5" x2="12" y2="7"></line></svg>
+          GPA Calculators
+        </a>
+      </div>
+
+      <!-- Hero Visual (Interactive CSS Mock Dashboard Card) -->
+      <div class="hero-visual glass-card" id="hero-dashboard-preview" style="padding: 2rem; max-width: 800px; text-align: left;">
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; margin-bottom: 1.5rem;">
+          <div style="display: flex; gap: 0.5rem;">
+            <span style="width: 12px; height: 12px; border-radius: 50%; background-color: var(--color-danger);"></span>
+            <span style="width: 12px; height: 12px; border-radius: 50%; background-color: var(--color-warning);"></span>
+            <span style="width: 12px; height: 12px; border-radius: 50%; background-color: var(--color-accent);"></span>
+          </div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Student Portal Mockup</div>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem;">
+          <div>
+            <h3 style="margin-bottom: 0.5rem; font-size: 1.4rem;">Performance Trends</h3>
+            <div style="height: 140px; border-radius: 8px; background: rgba(99, 102, 241, 0.05); border: 1px dashed var(--border-color-active); display: flex; align-items: flex-end; justify-content: space-around; padding: 1rem;">
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                <div style="width: 24px; height: 60px; background: linear-gradient(to top, var(--color-primary), var(--color-secondary)); border-radius: 4px;"></div>
+                <span style="font-size: 0.75rem; color: var(--text-secondary);">Sem 1</span>
+              </div>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                <div style="width: 24px; height: 80px; background: linear-gradient(to top, var(--color-primary), var(--color-secondary)); border-radius: 4px;"></div>
+                <span style="font-size: 0.75rem; color: var(--text-secondary);">Sem 2</span>
+              </div>
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem;">
+                <div style="width: 24px; height: 95px; background: linear-gradient(to top, var(--color-primary), var(--color-secondary)); border-radius: 4px; box-shadow: var(--glow-shadow);"></div>
+                <span style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 700;">Sem 3</span>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin-bottom: 0.5rem; font-size: 1.4rem;">Quick Stats</h3>
+            <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+              <div class="glass-card" style="padding: 0.75rem; border-radius: 10px; display: flex; justify-content: space-between; align-items: center;">
+                <span style="font-size: 0.8rem; color: var(--text-secondary);">Current CGPA</span>
+                <span style="font-weight: 700; color: var(--color-accent);">8.95 / 10</span>
+              </div>
+              <div class="glass-card" style="padding: 0.75rem; border-radius: 10px; display: flex; justify-content: space-between; align-items: center;">
+                <span style="font-size: 0.8rem; color: var(--text-secondary);">Attendance</span>
+                <span style="font-weight: 700; color: var(--color-warning);">82.5%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Features Grid Section -->
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Designed for Academic Excellence</h2>
+        <p class="section-subtitle">Every tool you need to track credits, calculate grades, and achieve your academic target CGPA.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="glass-card feature-card" id="feat-calc">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="2"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
+          </div>
+          <h3 class="feature-title">GP & Cumulative Calculator</h3>
+          <p class="feature-desc">Dynamically calculate SGPAs and overall CGPAs. Customize semesters, subject credits, and your grading scale at any time.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="glass-card feature-card" id="feat-predict">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M21.21 15.89A10 10 0 1 1 8 2.83" fill="none" stroke="currentColor" stroke-width="2"/><path d="M22 12A10 10 0 0 0 12 2v10z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="feature-title">CGPA Target Predictor</h3>
+          <p class="feature-desc">Input your target graduation CGPA, and our predictor instantly calculates the average SGPA required in your future semesters.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="glass-card feature-card" id="feat-attend">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3 class="feature-title">Attendance Smart Tracker</h3>
+          <p class="feature-desc">Monitor class attendance and calculate exactly how many consecutive lectures you can miss or must attend to meet requirements.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="glass-card feature-card" id="feat-grade">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3 class="feature-title">Grade Predictor</h3>
+          <p class="feature-desc">Calculate minimum exam scores required in final semester assessments to lock in your desired subject grades.</p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="glass-card feature-card" id="feat-charts">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="feature-title">Visual Performance Charts</h3>
+          <p class="feature-desc">Interactive dashboard line and radar charts plotting credit distributions and GPA trends using Chart.js.</p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="glass-card feature-card" id="feat-locker">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="2"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <h3 class="feature-title">Academic Notes Locker</h3>
+          <p class="feature-desc">Create category-sorted markdown cheat sheets, and browse previous university question papers directly inside the portal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Section -->
+  <section class="stats-section" id="statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">10.0 / 4.0</div>
+          <div class="stat-label">System Scales Supported</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Offline Client-Side Security</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">&lt; 0.1s</div>
+          <div class="stat-label">Instant Calculation Speeds</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">4+</div>
+          <div class="stat-label">ATS Resume Bullet Suggestions</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Box Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <h2 class="cta-title">Ready to Boost Your Grades?</h2>
+        <p class="cta-desc">Initialize your profile, enter your completed semester details, set targets, and track your progress in real-time.</p>
+        <a href="pages/dashboard.html" class="btn btn-primary btn-lg" id="cta-btn-get-started">Get Started Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <h3 style="font-family: var(--font-heading); color: var(--text-primary); margin-bottom: 0.5rem;">CGPA Booster Workspace</h3>
+          <p style="font-size: 0.9rem; max-width: 400px;">An original student portfolio utility demonstrating HTML5, modern responsive CSS3, and Local Storage data bindings.</p>
+        </div>
+        
+        <div class="footer-socials">
+          <a href="https://github.com" target="_blank" class="social-icon-btn" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="social-icon-btn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <a href="mailto:alex@example.com" class="social-icon-btn" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div style="border-top: 1px solid var(--border-color); margin-top: 2rem; padding-top: 1.5rem; text-align: center; font-size: 0.8rem; color: var(--text-muted);">
+        &copy; 2026 CGPA Booster Workspace. Built with HTML5, CSS3, & ES6 JavaScript. All data saved locally on your device.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/db.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

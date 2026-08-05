@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Settings | CGPA Booster Workspace</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Reusable SVG Gradients and Icons -->
+  <svg style="display: none;">
+    <defs>
+      <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#6366F1" />
+        <stop offset="100%" stop-color="#8B5CF6" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Global Header/Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="url(#logo-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        CGPA Booster
+      </a>
+      
+      <div class="nav-links">
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="calculators.html" class="nav-link">Calculators</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.22" x2="19.78" y2="4.22"/></svg>
+        </button>
+        
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        
+        <a href="dashboard.html" class="nav-profile">
+          <img class="nav-avatar" src="" alt="Student Profile">
+          <div class="nav-profile-info">
+            <span class="nav-profile-name">Student</span>
+            <span class="nav-profile-semester">Loading...</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sidebar + Content Workspace Layout -->
+  <div class="main-layout">
+    
+    <!-- Sidebar Panel Drawer -->
+    <aside class="sidebar">
+      <div class="sidebar-profile">
+        <div class="sidebar-avatar-container">
+          <img class="sidebar-avatar" src="" alt="Student Avatar">
+        </div>
+        <h2 class="sidebar-name">Student Name</h2>
+        <p class="sidebar-major">Engineering Branch</p>
+        <span class="sidebar-badge">3rd Semester</span>
+      </div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-menu-item">
+          <a href="dashboard.html">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+            Dashboard
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="calculators.html">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="9" x2="15" y2="9"></line><line x1="9" y1="13" x2="15" y2="13"></line><line x1="9" y1="17" x2="15" y2="17"></line><line x1="12" y1="5" x2="12" y2="7"></line></svg>
+            Calculators
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="resources.html">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            Resources
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="settings.html">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            Settings
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="about.html">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            About
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="contact.html">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            Contact
+          </a>
+        </li>
+      </ul>
+      
+      <div class="sidebar-footer">
+        CGPA Booster v1.0
+      </div>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="content-area with-sidebar">
+      <div style="margin-bottom: 2rem;">
+        <h1 style="font-size: 2.25rem;">Academic Workspace Settings</h1>
+        <p style="color: var(--text-secondary);">Customize your student profile, configure grading scales, and manage calculations systems.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; align-items: start;">
+        
+        <!-- Profile Config Form Card -->
+        <form class="glass-card" id="profile-form" style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div class="settings-section">
+            <h2 class="settings-section-title">Edit Profile Information</h2>
+            
+            <div class="form-group">
+              <label class="form-label">Select Avatar Concept</label>
+              <div class="avatar-selector">
+                <img class="avatar-option" data-avatar-id="avatar-grad" alt="Academic">
+                <img class="avatar-option" data-avatar-id="avatar-code" alt="Developer">
+                <img class="avatar-option" data-avatar-id="avatar-book" alt="Scholar">
+                <img class="avatar-option" data-avatar-id="avatar-rocket" alt="Innovator">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="profile-name">Student Name</label>
+                <input class="form-control" type="text" id="profile-name" required placeholder="Enter your full name">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="profile-sem">Current Semester</label>
+                <select class="form-control" id="profile-sem" required>
+                  <option value="1st Semester">1st Semester</option>
+                  <option value="2nd Semester">2nd Semester</option>
+                  <option value="3rd Semester">3rd Semester</option>
+                  <option value="4th Semester">4th Semester</option>
+                  <option value="5th Semester">5th Semester</option>
+                  <option value="6th Semester">6th Semester</option>
+                  <option value="7th Semester">7th Semester</option>
+                  <option value="8th Semester">8th Semester</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="profile-univ">University/College Name</label>
+                <input class="form-control" type="text" id="profile-univ" required placeholder="e.g. Apex Institute of Technology">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="profile-major">Major/Specialization</label>
+                <input class="form-control" type="text" id="profile-major" required placeholder="e.g. Computer Science & Engineering">
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; justify-content: flex-end;">
+            <button class="btn btn-primary" type="submit" id="btn-save-profile">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
+              Save Profile Changes
+            </button>
+          </div>
+        </form>
+
+        <!-- System Configuration Settings Column -->
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          
+          <!-- System Preferences Card -->
+          <div class="glass-card">
+            <h2 class="settings-section-title" style="margin-bottom: 1.25rem;">Academic System Prefs</h2>
+            
+            <div class="form-group">
+              <label class="form-label" for="setting-scale">Grading System</label>
+              <select class="form-control" id="setting-scale">
+                <option value="10-point">10.0 Grading Point Scale (O, A+, A, etc.)</option>
+                <option value="4.0-point">4.0 GPA US Scale (A, A-, B+, etc.)</option>
+              </select>
+              <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">Flipping this system will automatically recalculate your logged semesters to fit the target scheme values.</p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="setting-threshold">Attendance Target Requirement</label>
+              <div style="position: relative; display: flex; align-items: center;">
+                <input class="form-control" type="number" id="setting-threshold" min="50" max="100" required style="padding-right: 2.5rem;">
+                <span style="position: absolute; right: 1rem; color: var(--text-secondary); font-weight: 700;">%</span>
+              </div>
+              <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">Usually set to 75% or 80% to qualify for end semester exams.</p>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="setting-formula">Percentage Conversion Formula</label>
+              <input class="form-control" type="text" id="setting-formula" required placeholder="e.g. CGPA * 9.5">
+              <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">Standard Equation: <code>CGPA * 9.5</code>. Editable for custom college regulations.</p>
+            </div>
+          </div>
+
+          <!-- Danger Zone Card -->
+          <div class="glass-card" style="border-color: rgba(239, 68, 68, 0.2);">
+            <h2 class="settings-section-title" style="color: var(--color-danger); margin-bottom: 0.5rem;">Database Maintenance</h2>
+            <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.25rem;">Clear your cached profile, customized semester tables, logged grades, and study notes from local storage.</p>
+            <button class="btn btn-danger" id="btn-reset-db" style="width: 100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+              Reset All Academic Data
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Warning Modal Reset DB Confirmation -->
+  <div class="modal" id="reset-confirm-modal">
+    <div class="modal-content" style="border-color: var(--color-danger);">
+      <div class="modal-header">
+        <h3 class="modal-title" style="color: var(--color-danger);">Reset All Local Data?</h3>
+        <span class="modal-close" id="modal-close-btn">&times;</span>
+      </div>
+      <div class="modal-body">
+        <p style="margin-bottom: 1rem;">This operation will completely clear all custom profiles, attendance lists, courses, saved SGPAs, and personal study notes from your browser's Local Storage cache.</p>
+        <p style="font-weight: 700; color: var(--color-danger);">Warning: This action is permanent and cannot be undone!</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary btn-sm" id="reset-cancel-btn">Cancel</button>
+        <button class="btn btn-danger btn-sm" id="reset-confirm-btn">Confirm Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/db.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/settings.js"></script>
+</body>
+</html>

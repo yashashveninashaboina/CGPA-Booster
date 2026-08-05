@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Calculators | CGPA Booster Workspace</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Reusable SVG Gradients -->
+  <svg style="display: none;">
+    <defs>
+      <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#6366F1" />
+        <stop offset="100%" stop-color="#8B5CF6" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Global Header/Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="url(#logo-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        CGPA Booster
+      </a>
+      
+      <div class="nav-links">
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+        <a href="calculators.html" class="nav-link">Calculators</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle Dark/Light Mode">
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="sun-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.22" x2="19.78" y2="4.22"/></svg>
+        </button>
+        
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        
+        <a href="dashboard.html" class="nav-profile">
+          <img class="nav-avatar" src="" alt="Student Profile">
+          <div class="nav-profile-info">
+            <span class="nav-profile-name">Student</span>
+            <span class="nav-profile-semester">Loading...</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sidebar + Content Workspace Layout -->
+  <div class="main-layout">
+    
+    <!-- Sidebar Panel Drawer -->
+    <aside class="sidebar">
+      <div class="sidebar-profile">
+        <div class="sidebar-avatar-container">
+          <img class="sidebar-avatar" src="" alt="Student Avatar">
+        </div>
+        <h2 class="sidebar-name">Student Name</h2>
+        <p class="sidebar-major">Engineering Branch</p>
+        <span class="sidebar-badge">3rd Semester</span>
+      </div>
+      
+      <ul class="sidebar-menu">
+        <li class="sidebar-menu-item">
+          <a href="dashboard.html">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+            Dashboard
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="calculators.html">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="9" x2="15" y2="9"></line><line x1="9" y1="13" x2="15" y2="13"></line><line x1="9" y1="17" x2="15" y2="17"></line><line x1="12" y1="5" x2="12" y2="7"></line></svg>
+            Calculators
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="resources.html">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            Resources
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="settings.html">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            Settings
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="about.html">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            About
+          </a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="contact.html">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            Contact
+          </a>
+        </li>
+      </ul>
+      
+      <div class="sidebar-footer">
+        CGPA Booster v1.0
+      </div>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="content-area with-sidebar">
+      
+      <!-- Page Title -->
+      <div style="margin-bottom: 2rem;">
+        <h1 style="font-size: 2.25rem;">Academic Calculations Workspace</h1>
+        <p style="color: var(--text-secondary);">Track GPAs, predict grading targets, measure attendance requirements, and convert indices.</p>
+      </div>
+
+      <!-- Calculators Tabs Nav -->
+      <div class="calc-tabs">
+        <div class="calc-tab active" data-tab-target="sgpa-view">SGPA Calculator</div>
+        <div class="calc-tab" data-tab-target="cgpa-view">CGPA Calculator</div>
+        <div class="calc-tab" data-tab-target="target-view">CGPA Predictor</div>
+        <div class="calc-tab" data-tab-target="grade-view">Grade Predictor</div>
+        <div class="calc-tab" data-tab-target="attendance-view">Attendance Tracker</div>
+        <div class="calc-tab" data-tab-target="converter-view">Percentage Converter</div>
+      </div>
+
+      <!-- Tab Content Views -->
+      <div class="calc-content-container">
+
+        <!-- 1. SGPA VIEW -->
+        <section class="calc-view active" id="sgpa-view">
+          <div style="display: grid; grid-template-columns: 2.5fr 1.2fr; gap: 1.5rem; align-items: start;">
+            
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <h3 class="glass-card-title">
+                  <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                  Semester Subject Breakdown
+                </h3>
+                <button class="btn btn-secondary btn-sm" id="btn-add-subject">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                  Add Course Row
+                </button>
+              </div>
+
+              <div style="overflow-x: auto; margin-bottom: 1.5rem;">
+                <table class="sgpa-table" id="sgpa-subjects-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 50%;">Course / Subject Title</th>
+                      <th style="width: 20%;">Credits</th>
+                      <th style="width: 20%;">Grade Secured</th>
+                      <th style="width: 10%; text-align: center;">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="sgpa-table-body">
+                    <!-- Dynamic Rows Injected by JS -->
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="calc-footer-actions">
+                <button class="btn btn-secondary" id="btn-clear-sgpa">Reset Form</button>
+                <button class="btn btn-primary" id="btn-save-sgpa">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
+                  Save Sem to Dashboard
+                </button>
+              </div>
+            </div>
+
+            <!-- Result Sidebar -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="glass-card calc-result-box">
+                <div class="calc-result-lbl">Calculated SGPA</div>
+                <div class="calc-result-val" id="sgpa-result-display">0.00</div>
+                <p class="calc-result-tip" id="sgpa-result-credits">Total Credits: 0</p>
+              </div>
+              <div class="glass-card" style="padding: 1.25rem;">
+                <h4 style="margin-bottom: 0.5rem; font-size: 1rem;">SGPA Calculation Formula</h4>
+                <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">
+                  SGPA is calculated as the sum of credit points earned divided by total credits registered:<br>
+                  \[SGPA = \frac{\sum (Credits \times GradePoints)}{\sum Credits}\]
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 2. CGPA VIEW -->
+        <section class="calc-view" id="cgpa-view">
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; align-items: start;">
+            
+            <div class="glass-card">
+              <div class="glass-card-header">
+                <h3 class="glass-card-title">
+                  <svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                  Logged Semesters Summary
+                </h3>
+              </div>
+
+              <!-- List of Saved Semesters -->
+              <div id="cgpa-saved-semesters-list" class="semester-summary-list" style="margin-bottom: 1.5rem;">
+                <!-- Filled dynamically by JS -->
+              </div>
+
+              <div style="border-top: 1px solid var(--border-color); padding-top: 1.5rem; margin-top: 1.5rem;">
+                <h4 style="margin-bottom: 1rem;">Add Manual Semesters (Without Saving)</h4>
+                
+                <table class="sgpa-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 50%;">Semester Name</th>
+                      <th style="width: 25%;">Credits</th>
+                      <th style="width: 25%;">SGPA</th>
+                    </tr>
+                  </thead>
+                  <tbody id="cgpa-manual-table-body">
+                    <!-- Manual input rows -->
+                  </tbody>
+                </table>
+                
+                <div style="margin-top: 1rem; display: flex; gap: 1rem;">
+                  <button class="btn btn-secondary btn-sm" id="btn-cgpa-add-row">+ Add Semester Row</button>
+                  <button class="btn btn-secondary btn-sm" id="btn-cgpa-clear-manual">Clear Manual Rows</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Result Sidebar -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="glass-card calc-result-box">
+                <div class="calc-result-lbl">Overall CGPA</div>
+                <div class="calc-result-val" id="cgpa-result-display">0.00</div>
+                <p class="calc-result-tip" id="cgpa-result-credits">Cumulative Credits: 0</p>
+                <button class="btn btn-accent btn-sm" id="btn-cgpa-update-profile" style="margin-top: 1rem; width: 100%;">Sync to Profile Dashboard</button>
+              </div>
+              <div class="glass-card" style="padding: 1.25rem;">
+                <h4 style="margin-bottom: 0.5rem; font-size: 1rem;">CGPA Calculation Formula</h4>
+                <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">
+                  CGPA represents the cumulative performance across all semesters:
+                  \[CGPA = \frac{\sum (SGPA \times Credits)}{\sum Credits}\]
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 3. TARGET CGPA PREDICTOR -->
+        <section class="calc-view" id="target-view">
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; align-items: start;">
+            
+            <div class="glass-card">
+              <h3 class="glass-card-title" style="margin-bottom: 1.5rem;">
+                <svg viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+                CGPA Goal Planner
+              </h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="target-current-cgpa">Current Cumulative CGPA</label>
+                  <input class="form-control" type="number" id="target-current-cgpa" min="0" max="10" step="0.01" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="target-current-credits">Credits Earned So Far</label>
+                  <input class="form-control" type="number" id="target-current-credits" min="0" required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="target-goal-cgpa">Target Desired CGPA</label>
+                  <input class="form-control" type="number" id="target-goal-cgpa" min="0" max="10" step="0.01" required>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="target-remaining-credits">Remaining Credits to Complete</label>
+                  <input class="form-control" type="number" id="target-remaining-credits" min="1" required>
+                </div>
+              </div>
+
+              <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
+                <button class="btn btn-primary" id="btn-calculate-target">Predict Required SGPA</button>
+              </div>
+            </div>
+
+            <!-- Result Sidebar -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="glass-card calc-result-box" id="target-result-card">
+                <div class="calc-result-lbl">Required Future SGPA</div>
+                <div class="calc-result-val" id="target-result-display">0.00</div>
+                <p class="calc-result-tip" id="target-result-summary">Plan your semester targets.</p>
+              </div>
+              <div class="glass-card" style="padding: 1.25rem;">
+                <h4 style="margin-bottom: 0.5rem; font-size: 1rem;">Target Planning Logic</h4>
+                <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">
+                  Uses algebra to solve for the required future SGPA ($S_{req}$):
+                  \[S_{req} = \frac{(C_{target} \times T_{total}) - (C_{curr} \times T_{curr})}{T_{rem}}\]
+                  Where $T$ represents credit counts and $C$ represents cumulative GPAs.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 4. GRADE PREDICTOR -->
+        <section class="calc-view" id="grade-view">
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; align-items: start;">
+            
+            <div class="glass-card">
+              <h3 class="glass-card-title" style="margin-bottom: 1.5rem;">
+                <svg viewBox="0 0 24 24"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16" y1="8" x2="2" y2="22" stroke="currentColor" stroke-width="2"/></svg>
+                Course Grade Goal Target
+              </h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="grade-goal-select">Desired Target Letter Grade</label>
+                  <select class="form-control" id="grade-goal-select">
+                    <!-- Loaded dynamically based on scale -->
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="grade-internal-weight">Internal Assessments Weightage</label>
+                  <div style="position: relative; display: flex; align-items: center;">
+                    <input class="form-control" type="number" id="grade-internal-weight" min="10" max="90" value="40" style="padding-right: 2.5rem;">
+                    <span style="position: absolute; right: 1rem; color: var(--text-secondary); font-weight: 700;">%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="grade-internal-scored">Internal Marks Scored (Percentage or Raw)</label>
+                  <div style="display: flex; gap: 0.5rem; align-items: center;">
+                    <input class="form-control" type="number" id="grade-internal-scored" min="0" step="0.1" placeholder="e.g. 32" required>
+                    <span style="color: var(--text-secondary); font-weight: 700;">/</span>
+                    <input class="form-control" type="number" id="grade-internal-total" min="1" placeholder="e.g. 40" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="grade-external-weight">End Semester Exam Weightage</label>
+                  <div style="position: relative; display: flex; align-items: center;">
+                    <input class="form-control" type="number" id="grade-external-weight" value="60" disabled style="padding-right: 2.5rem; opacity: 0.7;">
+                    <span style="position: absolute; right: 1rem; color: var(--text-secondary); font-weight: 700;">%</span>
+                  </div>
+                  <p style="font-size: 0.7rem; color: var(--text-muted); margin-top: 0.25rem;">Automatically calculated as remaining weight.</p>
+                </div>
+              </div>
+
+              <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
+                <button class="btn btn-primary" id="btn-calculate-grade">Predict Final Score</button>
+              </div>
+            </div>
+
+            <!-- Result Sidebar -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="glass-card calc-result-box" id="grade-result-card">
+                <div class="calc-result-lbl">Required Final Exam Score</div>
+                <div class="calc-result-val" id="grade-result-display">0.0%</div>
+                <p class="calc-result-tip" id="grade-result-summary">Predict marks needed in finals.</p>
+              </div>
+              <div class="glass-card" style="padding: 1.25rem;">
+                <h4 style="margin-bottom: 0.5rem; font-size: 1rem;">Calculation Explanation</h4>
+                <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">
+                  The system evaluates what fraction of overall percentage you've already locked in. It then computes what % score you need out of 100 in the final exam (weighted at the remaining portion) to hit the grade boundary.
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 5. ATTENDANCE VIEW -->
+        <section class="calc-view" id="attendance-view">
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; align-items: start;">
+            
+            <div class="glass-card">
+              <h3 class="glass-card-title" style="margin-bottom: 1.5rem;">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><polyline points="12 6 12 12 16 14"/></svg>
+                Attendance Requirement Analyst
+              </h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="attendance-attended">Number of Classes Attended</label>
+                  <input class="form-control" type="number" id="attendance-attended" min="0" required placeholder="e.g. 60">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="attendance-held">Total Number of Classes Held</label>
+                  <input class="form-control" type="number" id="attendance-held" min="1" required placeholder="e.g. 75">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="attendance-required">Target Attendance Policy Requirement</label>
+                  <div style="position: relative; display: flex; align-items: center;">
+                    <input class="form-control" type="number" id="attendance-required" min="50" max="100" style="padding-right: 2.5rem;">
+                    <span style="position: absolute; right: 1rem; color: var(--text-secondary); font-weight: 700;">%</span>
+                  </div>
+                  <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">Pre-loaded from settings workspace.</p>
+                </div>
+                <div class="form-group" style="display: flex; align-items: flex-end;">
+                  <button class="btn btn-primary" id="btn-calculate-attendance" style="width: 100%;">Analyze Attendance</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Result Sidebar -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="glass-card calc-result-box" id="attendance-result-card">
+                <div class="calc-result-lbl">Current Rate & Analysis</div>
+                <div class="calc-result-val" id="attendance-result-display">0.0%</div>
+                <p class="calc-result-tip" id="attendance-result-summary">Analyze lecture schedules.</p>
+                <button class="btn btn-accent btn-sm" id="btn-attendance-sync" style="margin-top: 1rem; width: 100%;">Sync to Dashboard</button>
+              </div>
+              <div class="glass-card" style="padding: 1.25rem;">
+                <h4 style="margin-bottom: 0.5rem; font-size: 1rem;">Attendance Margin Formula</h4>
+                <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4;">
+                  Determines required sessions $X$ to reach requirement $R$, or affordable skips $Y$ before dropping below $R$:
+                  \[X \ge \frac{R \cdot T - A}{1 - R} \quad \text{and} \quad Y \le \frac{A - R \cdot T}{R}\]
+                </p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- 6. PERCENTAGE CONVERTER VIEW -->
+        <section class="calc-view" id="converter-view">
+          <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; align-items: start;">
+            
+            <div class="glass-card">
+              <h3 class="glass-card-title" style="margin-bottom: 1.5rem;">
+                <svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                CGPA & Percentage Translator
+              </h3>
+
+              <div class="form-group">
+                <label class="form-label" for="convert-mode">Conversion Operation</label>
+                <select class="form-control" id="convert-mode">
+                  <option value="cgpa-to-pct">CGPA to Percentage (%)</option>
+                  <option value="pct-to-cgpa">Percentage (%) to CGPA</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" id="convert-input-label" for="convert-input-val">Enter CGPA</label>
+                <input class="form-control" type="number" id="convert-input-val" min="0" max="10" step="0.01" required placeholder="e.g. 8.50">
+              </div>
+
+              <div style="display: flex; justify-content: flex-end; margin-top: 1rem;">
+                <button class="btn btn-primary" id="btn-convert">Translate Value</button>
+              </div>
+            </div>
+
+            <!-- Result Sidebar -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div class="glass-card calc-result-box">
+                <div class="calc-result-lbl" id="convert-result-label">Percentage Result</div>
+                <div class="calc-result-val" id="convert-result-display">0.00%</div>
+                <p class="calc-result-tip" id="convert-result-formula">Formula Used: CGPA * 9.5</p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="../js/db.js"></script>
+  <script src="../js/main.js"></script>
+  <script src="../js/calculators.js"></script>
+</body>
+</html>
