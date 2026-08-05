@@ -141,6 +141,7 @@ Add these high-impact, ATS-friendly bullet points to your resume under your Tech
 
 ---
 
-## 📄 License
+## Notes
+This project is a client-side academic portal built using HTML5, CSS3, and JavaScript.
+All features run entirely in the browser, with no server-side dependencies.
 
-This project is licensed under the MIT License - see the LICENSE details for permissions. Made with 💻 and 🎓.
